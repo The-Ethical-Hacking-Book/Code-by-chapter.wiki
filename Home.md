@@ -1,5 +1,5 @@
 ## Welcome to the _Ethical Hacking: A Hands-on Introduction to Breaking In_ wiki page. 
-#### This will serve as a good starting point to solve some of the most common issues faced when working through the book, authored by Daniel Graham. This wiki page will be ever evolving as technologies and software evolve or become obsolete. With your help in the **Discord** server, we can ensure that everyone can have a great, first time hands on experience. Please reach out to NomadNightmare with any issues that may not be covered in this page. Big thanks to PenReshwet, ChicoDude112, and Kusikabe for your help in creating this page.
+This will serve as a good starting point to solve some of the most common issues faced when working through the book, authored by Daniel Graham. This wiki page will be ever evolving as technologies and software evolve or become obsolete. With your help in the **Discord** server, we can ensure that everyone can have a great, first time hands on experience. Please reach out to NomadNightmare with any issues that may not be covered in this page. Big thanks to _PenReshwet_, _ChicoDude112_, and _Kusikabe_ for your help in creating this page.
 
 ### Setting up the VM's
 
