@@ -316,12 +316,7 @@ Now you can:
   * Capture traffic with **packet capture** in the pfSense UI.
   * Simulate DMZ, VLANs, etc. later if you want to get fancy.
 
----
 
-If you’d like, next step we can:
-
-* Turn this into a **student-friendly checklist PDF**, or
-* Design a couple of **intro labs** (“Verify connectivity”, “Scan with nmap”, “exploit vsftpd on Metasploitable2”, “watch traffic in pfSense capture”).
 
 [1]: https://mac.getutm.app/?utm_source=chatgpt.com "UTM | Virtual machines for Mac"
 [2]: https://en.wikipedia.org/wiki/UTM_%28software%29?utm_source=chatgpt.com "UTM (software)"
